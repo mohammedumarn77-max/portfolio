@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohammed Umar — Portfolio</title>
-<meta name="claude:search" content="A personal developer portfolio for an IT student, with an about section, grouped skills, featured and smaller project cards, education results, certifications, a CV download and contact links. A clean white page with bold sans-serif type, a cobalt blue accent and an illustrated mock-up of a theatre seat-booking app. Includes an interactive restaurant menu-matrix concept demo with a sample profit simulation. Also known as a resume site, CV website or personal homepage.">
+<meta name="claude:search" content="A personal developer portfolio for an IT student, with an about section, grouped skills, featured and smaller project cards, education results, certifications, a CV download and contact links. A clean white page with bold sans-serif type and a cobalt blue accent, with illustrated project cards showing a theatre seat map and a restaurant menu dashboard. Includes an interactive restaurant menu-matrix concept demo with a sample profit simulation. Also known as a resume site, CV website or personal homepage.">
 <meta name="description" content="Mohammed Umar — IT student and aspiring web developer. Projects, skills and contact details.">
 <meta name="theme-color" content="#0a5cff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a5cff'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='white' text-anchor='middle'%3EMU%3C/text%3E%3C/svg%3E">
@@ -74,7 +74,7 @@ header.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--b
 
 /* Hero */
 .hero{padding-top:clamp(40px,6vw,88px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero .wrap>div{max-width:880px}
 .status{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--mute);margin-bottom:18px}
 .status i{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 22%,transparent)}
 .hero h1{font-size:clamp(42px,5.6vw,64px);line-height:1.02;letter-spacing:-.035em}
@@ -84,38 +84,7 @@ header.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--b
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
 .facts b{display:block;font-size:15px;font-weight:700}
 .facts span{display:block;font-size:14px;color:var(--mute);line-height:1.4;margin-top:2px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
-
-/* Hero illustration: SeatSight booking screen */
-.art{position:relative;isolation:isolate;padding:28px 28px 92px 0}
-.art::before{content:"";position:absolute;inset:0 0 28px 56px;background:var(--blue);border-radius:28px;z-index:-1}
-.win{background:var(--card);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line)}
-.chrome{display:flex;align-items:center;gap:7px;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--soft)}
-.chrome i{width:11px;height:11px;border-radius:50%;background:var(--line)}
-.chrome i:nth-child(1){background:#ff5f57}.chrome i:nth-child(2){background:#febc2e}.chrome i:nth-child(3){background:#28c840}
-.chrome span{margin-left:10px;flex:1;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 12px;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.app{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;padding:18px}
-.hall{display:grid;gap:10px;align-content:start}
-.stage{display:block;width:100%;height:auto}
-.seats{display:grid;gap:5px}
-.srow{display:grid;grid-template-columns:14px repeat(5,minmax(0,1fr)) 6px repeat(5,minmax(0,1fr));gap:4px;align-items:center}
-.srow em{font-style:normal;font-size:13px;color:var(--mute);font-weight:600;text-align:center}
-.seat{aspect-ratio:1.15;border-radius:4px 4px 2px 2px;background:light-dark(#dfe7fb,#24304a);border:1px solid light-dark(#c7d4f5,#2f3d5c)}
-.seat.t{background:light-dark(#eceef2,#1c212b);border-color:transparent}
-.seat.s{background:var(--blue);border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 30%,transparent)}
-.view{display:grid;gap:10px;align-content:start;background:var(--soft);border-radius:12px;padding:12px}
-.view svg{display:block;width:100%;height:auto;border-radius:8px}
-.view b{font-size:15px;line-height:1.2}
-.view small{font-size:13px;color:var(--mute);margin-top:-6px}
-.view .go{display:block;text-align:center;background:var(--blue);color:#fff;border-radius:8px;padding:8px;font-size:13px;font-weight:700}
-.mini{position:absolute;left:0;bottom:0;width:min(220px,46%);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--shadow)}
-.mini b{display:block;font-size:13px;font-weight:700}
-.mini small{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
-.mini svg{display:block;width:100%;height:auto}
-.art-note{font-size:13px;color:var(--mute);text-align:right;margin-top:10px}
-@media(max-width:900px){.art{max-width:640px;margin-top:8px}}
-@media(max-width:520px){.app{grid-template-columns:minmax(0,1fr)}.view{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.view svg{grid-row:span 3}.mini{display:none}.art{padding:16px 16px 16px 0}.art::before{inset:0 0 0 32px}}
 
 /* About */
 .about{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
@@ -316,57 +285,6 @@ thead th{font-weight:600;color:var(--mute);font-size:14px}
           <div><b>4 projects</b><span>Web apps and hardware concepts</span></div>
           <div><b>7 certifications</b><span>Google, Cisco, MathWorks, NPTEL and more</span></div>
         </div>
-      </div>
-
-      <div>
-        <div class="art" role="img" aria-label="Illustration of the SeatSight seat-booking screen, with seat D7 selected and a preview of the view from that seat, beside a small Culinomics menu-matrix card">
-          <div class="win" aria-hidden="true">
-            <div class="chrome"><i></i><i></i><i></i><span>SeatSight · Choose your seat</span></div>
-            <div class="app">
-              <div class="hall">
-                <svg class="stage" viewBox="0 0 300 46">
-                  <defs><linearGradient id="stg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b7bff"/><stop offset="1" stop-color="#0a5cff"/></linearGradient></defs>
-                  <path d="M20 8 Q150 -4 280 8 L268 34 Q150 24 32 34 Z" fill="url(#stg)"/>
-                  <text x="150" y="25" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" font-family="Figtree,sans-serif">Stage</text>
-                </svg>
-                <div class="seats" id="seats"></div>
-              </div>
-              <div class="view">
-                <svg viewBox="0 0 160 110">
-                  <defs>
-                    <linearGradient id="vw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2140"/><stop offset="1" stop-color="#0b0f22"/></linearGradient>
-                    <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c58a4a"/><stop offset="1" stop-color="#8a5a2b"/></linearGradient>
-                    <radialGradient id="sp" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#fff6d6" stop-opacity=".75"/><stop offset="1" stop-color="#fff6d6" stop-opacity="0"/></radialGradient>
-                  </defs>
-                  <rect width="160" height="110" fill="url(#vw)"/>
-                  <path d="M30 22 H130 V70 H30 Z" fill="#11162e"/>
-                  <path d="M80 22 L58 70 H102 Z" fill="url(#sp)"/>
-                  <path d="M30 70 H130 L150 86 H10 Z" fill="url(#fl)"/>
-                  <path d="M22 14 H52 Q44 44 50 72 H22 Z" fill="#c8202a"/><path d="M22 14 H34 Q30 44 34 72 H22 Z" fill="#9c1820"/>
-                  <path d="M138 14 H108 Q116 44 110 72 H138 Z" fill="#c8202a"/><path d="M138 14 H126 Q130 44 126 72 H138 Z" fill="#9c1820"/>
-                  <rect x="18" y="8" width="124" height="8" rx="2" fill="#7d1219"/>
-                  <circle cx="80" cy="56" r="5" fill="#f5d7b8"/><path d="M74 70 Q80 58 86 70 Z" fill="#f5c451"/>
-                  <g fill="#05070f"><path d="M-4 112 q0-20 22-20t22 20z"/><circle cx="18" cy="86" r="9"/><path d="M118 112 q0-20 22-20t22 20z"/><circle cx="140" cy="86" r="9"/></g>
-                </svg>
-                <b>View from D7</b>
-                <small>Row D · centre block</small>
-                <span class="go">Book seat</span>
-              </div>
-            </div>
-          </div>
-          <div class="mini" aria-hidden="true">
-            <b>Culinomics</b><small>Menu matrix · concept</small>
-            <svg viewBox="0 0 180 104">
-              <rect x="0" y="0" width="90" height="52" fill="#e6261f" opacity=".14"/>
-              <rect x="90" y="0" width="90" height="52" fill="#0a5cff" opacity=".16"/>
-              <rect x="0" y="52" width="90" height="52" fill="#8a93a6" opacity=".16"/>
-              <rect x="90" y="52" width="90" height="52" fill="#ffb400" opacity=".2"/>
-              <g font-size="10" font-weight="700" font-family="Figtree,sans-serif" fill="currentColor" opacity=".7"><text x="6" y="14">Puzzles</text><text x="174" y="14" text-anchor="end">Stars</text><text x="6" y="98">Dogs</text><text x="174" y="98" text-anchor="end">Plowhorses</text></g>
-              <g stroke-width="2"><circle cx="130" cy="26" r="6" fill="#0a5cff"/><circle cx="150" cy="38" r="6" fill="#0a5cff"/><circle cx="40" cy="30" r="6" fill="#e6261f"/><circle cx="120" cy="72" r="6" fill="#ffb400"/><circle cx="160" cy="66" r="6" fill="#ffb400"/><circle cx="34" cy="76" r="6" fill="#8a93a6"/></g>
-            </svg>
-          </div>
-        </div>
-        <p class="art-note">Illustration based on my projects</p>
       </div>
     </div>
   </section>
@@ -645,18 +563,6 @@ thead th{font-weight:600;color:var(--mute);font-size:14px}
     return `<a href="${esc(c.href)}"${ext}>${ICONS[c.icon] || ''}<span>${esc(c.label)}<small>${esc(c.sub)}</small></span>${arrow}</a>`;
   }).join('');
   document.getElementById('year').textContent = new Date().getFullYear();
-
-  /* ---------- Hero seat map ---------- */
-  const taken = new Set(['A2','A3','A8','B5','B6','B9','C1','C10','D3','D4','E6','E7','E8','F2','F9','F10']);
-  document.getElementById('seats').innerHTML = 'ABCDEF'.split('').map(r => {
-    let cells = `<em>${r}</em>`;
-    for (let n = 1; n <= 10; n++) {
-      if (n === 6) cells += '<span></span>';
-      const id = r + n;
-      cells += `<span class="seat${id === 'D7' ? ' s' : taken.has(id) ? ' t' : ''}"></span>`;
-    }
-    return `<div class="srow">${cells}</div>`;
-  }).join('');
 
   /* SeatSight project illustration: curved rows of seats */
   const SV = 'http://www.w3.org/2000/svg';
